@@ -1,8 +1,8 @@
 """Walmart scraper API: requests example.
 
 Runs DataGuru's Walmart APIs and prints the JSON they return:
-  - Walmart Product Details: $0.0018 per successful request ($1.80 per 1,000)
-  - Walmart Search: $0.0018 per successful request ($1.80 per 1,000)
+  - Walmart Product Details: $0.0019 per successful request ($1.90 per 1,000)
+  - Walmart Search: $0.0019 per successful request ($1.90 per 1,000)
 
 Setup:
     pip install -r requirements.txt

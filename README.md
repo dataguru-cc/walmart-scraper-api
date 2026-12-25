@@ -2,14 +2,14 @@
 
 Scrape Walmart with a JSON API. This repo has working Python examples for DataGuru's Walmart scraper APIs: Walmart Product Details and Walmart Search.
 
-[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0018 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
+[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0019 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
 
 ## Walmart APIs
 
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
-| [Walmart Product Details](#walmart-product-details) | Scrape Walmart product details, pricing, stock, local store pickup, aisle location, and seller info. | $0.0018 | [https://dataguru.cc/apis/walmart-products-details/](https://dataguru.cc/apis/walmart-products-details/) |
-| [Walmart Search](#walmart-search) | Search Walmart by keyword or search URL and get matching products, seller details, ratings and reviews. | $0.0018 | [https://dataguru.cc/apis/walmart-search/](https://dataguru.cc/apis/walmart-search/) |
+| [Walmart Product Details](#walmart-product-details) | Scrape Walmart product details, pricing, stock, local store pickup, aisle location, and seller info. | $0.0019 | [https://dataguru.cc/apis/walmart-products-details/](https://dataguru.cc/apis/walmart-products-details/) |
+| [Walmart Search](#walmart-search) | Search Walmart by keyword or search URL and get matching products, seller details, ratings and reviews. | $0.0019 | [https://dataguru.cc/apis/walmart-search/](https://dataguru.cc/apis/walmart-search/) |
 
 ## Quick start
 
@@ -44,7 +44,7 @@ All requests use the header `Authorization: Api-Key YOUR_API_KEY`. Errors return
 Scrape Walmart product details, pricing, stock, local store pickup, aisle location, and seller info.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/walmart/products/details`
-- Price: $0.0018 per successful request ($1.80 per 1,000)
+- Price: $0.0019 per successful request ($1.90 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/walmart-products-details/
 - Documentation: https://dataguru.cc/documentation/walmart-products-details/
@@ -344,7 +344,7 @@ Values are type placeholders from the API's published schema, not real data.
 Search Walmart by keyword or search URL and get matching products, seller details, ratings and reviews.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/walmart/search`
-- Price: $0.0018 per successful request ($1.80 per 1,000)
+- Price: $0.0019 per successful request ($1.90 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/walmart-search/
 - Documentation: https://dataguru.cc/documentation/walmart-search/
