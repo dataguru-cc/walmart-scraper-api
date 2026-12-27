@@ -45,7 +45,7 @@ Scrape Walmart product details, pricing, stock, local store pickup, aisle locati
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/walmart/products/details`
 - Price: $0.0019 per successful request ($1.90 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/walmart-products-details/
 - Documentation: https://dataguru.cc/documentation/walmart-products-details/
 
@@ -345,7 +345,7 @@ Search Walmart by keyword or search URL and get matching products, seller detail
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/walmart/search`
 - Price: $0.0019 per successful request ($1.90 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/walmart-search/
 - Documentation: https://dataguru.cc/documentation/walmart-search/
 
