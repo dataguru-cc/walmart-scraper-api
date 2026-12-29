@@ -9,7 +9,7 @@ Scrape Walmart with a JSON API. This repo has working Python examples for DataGu
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
 | [Walmart Product Details](#walmart-product-details) | Scrape Walmart product details, pricing, stock, local store pickup, aisle location, and seller info. | $0.0019 | [https://dataguru.cc/apis/walmart-products-details/](https://dataguru.cc/apis/walmart-products-details/) |
-| [Walmart Search](#walmart-search) | Search Walmart by keyword or search URL and get matching products, seller details, ratings and reviews. | $0.0019 | [https://dataguru.cc/apis/walmart-search/](https://dataguru.cc/apis/walmart-search/) |
+| [Walmart Search](#walmart-search) | Search Walmart by keyword or search URL and get matching products, seller details, ratings and reviews. | $0.0036 | [https://dataguru.cc/apis/walmart-search/](https://dataguru.cc/apis/walmart-search/) |
 
 ## Quick start
 
@@ -344,7 +344,7 @@ Values are type placeholders from the API's published schema, not real data.
 Search Walmart by keyword or search URL and get matching products, seller details, ratings and reviews.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/walmart/search`
-- Price: $0.0019 per successful request ($1.90 per 1,000)
+- Price: $0.0036 per successful request ($3.60 per 1,000)
 - Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/walmart-search/
 - Documentation: https://dataguru.cc/documentation/walmart-search/
